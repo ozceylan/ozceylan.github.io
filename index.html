@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Oğuz Ceylan – Portfolio</title>
+  <meta name="description" content="Electronics and Communication Engineering student at Istanbul Technical University – PCB design, embedded systems and FPGA projects.">
+  <style>
+    :root { --bar: #d9e2f3; --text: #222; --muted: #595959; --accent: #2f5597; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Arial, Helvetica, sans-serif; color: var(--text); background: #f6f7f9; }
+    header { background: var(--bar); padding: 28px 20px; }
+    .wrap { max-width: 960px; margin: 0 auto; }
+    h1 { margin: 0; font-size: 2.2rem; color: var(--muted); }
+    .subtitle { margin: 6px 0 14px; color: var(--muted); }
+    nav a { display: inline-block; margin: 4px 10px 4px 0; padding: 8px 14px; border-radius: 6px;
+            background: #fff; color: var(--accent); text-decoration: none; font-weight: bold; font-size: .95rem; }
+    nav a:hover { background: var(--accent); color: #fff; }
+    main { padding: 20px; }
+    .viewer { width: 100%; height: 85vh; border: 1px solid #ccc; border-radius: 6px; background: #fff; }
+    .note { color: var(--muted); font-size: .9rem; margin: 10px 0 0; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>Oğuz Ceylan</h1>
+      <p class="subtitle">Electronics and Communication Engineering Student, Istanbul Technical University</p>
+      <nav>
+        <a href="portfolio.pdf" download>Download Portfolio (PDF)</a>
+        <a href="https://www.linkedin.com/in/o%C4%9Fuz-ceylan-11962225b" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:oguz.ceylan52@hotmail.com">E-mail</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <div class="wrap">
+      <object class="viewer" data="portfolio.pdf" type="application/pdf">
+        <p>Your browser cannot display the PDF here. <a href="portfolio.pdf">Open the portfolio</a>.</p>
+      </object>
+      <p class="note">On mobile, use “Download Portfolio (PDF)” if the preview does not load.</p>
+    </div>
+  </main>
+</body>
+</html>
